@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "generated_at": "2026-12-17 13:45",
+  "generated_at": "2026-12-17 16:23",
   "market": {
     "enabled": true,
     "mode": "강세장",
@@ -21,20 +21,20 @@
       },
       "nasdaq_fut": {
         "name": "나스닥선물",
-        "change_pct": 2.64,
-        "value": 26942.25,
+        "change_pct": 4.36,
+        "value": 27392.75,
         "source": "yfinance"
       },
       "sox": {
         "name": "SOX",
-        "change_pct": 5.99,
-        "value": 9369.9296875,
+        "change_pct": 6.63,
+        "value": 9991.6044921875,
         "source": "yfinance"
       },
       "usdkrw": {
         "name": "환율",
-        "change_pct": 0.35,
-        "value": 1345.5899658203125,
+        "change_pct": 0.25,
+        "value": 1344.25,
         "source": "yfinance"
       }
     },
@@ -44,7 +44,7 @@
       "나스닥선물 강세",
       "SOX 강세"
     ],
-    "summary": "코스피 +2.26% / 코스닥 +1.49% / 나스닥선물 +2.64% / SOX +5.99% / 환율 +0.35% | 시장판정: 강세장 (코스피 강세, 코스닥 강세, 나스닥선물 강세)"
+    "summary": "코스피 +2.26% / 코스닥 +1.49% / 나스닥선물 +4.36% / SOX +6.63% / 환율 +0.25% | 시장판정: 강세장 (코스피 강세, 코스닥 강세, 나스닥선물 강세)"
   },
   "stocks": [
     {
