@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23 14:20",
+  "generated_at": "2026-12-23 17:07",
   "market": {
     "enabled": true,
     "mode": "중립장",
@@ -21,27 +21,29 @@
       },
       "nasdaq_fut": {
         "name": "나스닥선물",
-        "change_pct": -0.12,
-        "value": 27782.0,
+        "change_pct": 0.33,
+        "value": 27906.25,
         "source": "yfinance"
       },
       "sox": {
         "name": "SOX",
-        "change_pct": -0.67,
-        "value": 10125.6201171875,
+        "change_pct": -4.83,
+        "value": 9636.6650390625,
         "source": "yfinance"
       },
       "usdkrw": {
         "name": "환율",
-        "change_pct": 0.59,
-        "value": 1339.3199462890625,
+        "change_pct": 0.55,
+        "value": 1338.8299560546875,
         "source": "yfinance"
       }
     },
     "reasons": [
-      "코스피 강세"
+      "코스피 강세",
+      "나스닥선물 강세",
+      "SOX 약세"
     ],
-    "summary": "코스피 +0.97% / 코스닥 -0.50% / 나스닥선물 -0.12% / SOX -0.67% / 환율 +0.59% | 시장판정: 중립장 (코스피 강세)"
+    "summary": "코스피 +0.97% / 코스닥 -0.50% / 나스닥선물 +0.33% / SOX -4.83% / 환율 +0.55% | 시장판정: 중립장 (코스피 강세, 나스닥선물 강세, SOX 약세)"
   },
   "stocks": [
     {
@@ -74,11 +76,11 @@
       "after_source": "api",
       "chart_score": 45,
       "supply_score": 30,
-      "news_score": 68,
-      "news_grade": "B",
+      "news_score": 78,
+      "news_grade": "A",
       "news_kw": "수주",
-      "news_title": "두산에너빌리티, 美 SMR 48기 추진 땐 2.6조 수주 기회",
-      "news_flags": "②직접언급",
+      "news_title": "\"두산에너빌리티, 11월까지 정책 모멘텀…원전·SMR 수주 확대\"[클릭e종목]",
+      "news_flags": "①장마감후 ②직접언급",
       "after_score": 10,
       "after_quality_score": 6,
       "close_strength_score": 8,
@@ -88,11 +90,11 @@
       "long_bull": true,
       "gap_up_pct": -0.58,
       "candle_score": 18,
-      "news_contrib": 20,
-      "news_grade_bonus": 4,
+      "news_contrib": 23,
+      "news_grade_bonus": 8,
       "overheat_penalty": -8,
       "upper_wick_penalty": 0,
-      "expected_gap_pct": 3.15,
+      "expected_gap_pct": 3.3,
       "target_price": 59100,
       "risk_pct": 1.8,
       "risk_price": 56100,
@@ -105,7 +107,7 @@
       "material_type": "수주",
       "material_reason": "계약·공급·수주성 재료",
       "material_score_adjust": 10,
-      "total_score": 143,
+      "total_score": 150,
       "memo": "",
       "ai_comment": "수주 재료 + 고가권 마감 + 시간외 +10.2% → 익일 갭 시도 가능"
     },
